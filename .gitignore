@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.so
+*.whl
+stage/remote-workflow/encoded/
+stage/remote-workflow/products/
+stage/remote-workflow/fit.json
+stage/remote-workflow/fixed.json
+stage/remote-workflow/moving.json
+stage/remote-workflow/warm6-journal-*/

@@ -1,0 +1,82 @@
+{
+  "scope": "fresh, six balanced warm-local CPU pairs, same two original CT windows, no HTTP",
+  "pairs": [
+    {
+      "pair": 1,
+      "order": "BA",
+      "official_s": 5.302079215000049,
+      "v4_s": 2.358419139999569,
+      "official_rss_mib": 311.3984375,
+      "v4_rss_mib": 244.3828125,
+      "equal_values": 4194304,
+      "reopened_arrays": 4
+    },
+    {
+      "pair": 2,
+      "order": "BA",
+      "official_s": 4.825220495999929,
+      "v4_s": 1.396322290000171,
+      "official_rss_mib": 310.53125,
+      "v4_rss_mib": 244.4375,
+      "equal_values": 4194304,
+      "reopened_arrays": 4
+    },
+    {
+      "pair": 3,
+      "order": "AB",
+      "official_s": 4.595382952000364,
+      "v4_s": 1.315953461999925,
+      "official_rss_mib": 310.7109375,
+      "v4_rss_mib": 244.47265625,
+      "equal_values": 4194304,
+      "reopened_arrays": 4
+    },
+    {
+      "pair": 4,
+      "order": "BA",
+      "official_s": 4.4799875730004715,
+      "v4_s": 1.299907630999769,
+      "official_rss_mib": 311.37109375,
+      "v4_rss_mib": 244.47265625,
+      "equal_values": 4194304,
+      "reopened_arrays": 4
+    },
+    {
+      "pair": 5,
+      "order": "AB",
+      "official_s": 4.739635443000225,
+      "v4_s": 1.5396361780003645,
+      "official_rss_mib": 311.2578125,
+      "v4_rss_mib": 250.78125,
+      "equal_values": 4194304,
+      "reopened_arrays": 4
+    },
+    {
+      "pair": 6,
+      "order": "AB",
+      "official_s": 5.017098934999922,
+      "v4_s": 1.7368759130004037,
+      "official_rss_mib": 311.32421875,
+      "v4_rss_mib": 244.49609375,
+      "equal_values": 4194304,
+      "reopened_arrays": 4
+    }
+  ],
+  "median_paired_speedup": 3.2520245822721736,
+  "elapsed_reduction_pct": 69.2499249405641,
+  "throughput_gain_pct": 225.20245822721736,
+  "output_digests": {
+    "primary": "55f68e83d5813732b677043f9107625bb0376005ab91734024be9df93301cc2b",
+    "holdout": "58fb94e3ec3611dbfe8ca1c0f2201249da935f0b0111acf6fbab89d0702b1ed0"
+  },
+  "equal_arrays": 24,
+  "exact_values_per_pair": 4194304,
+  "rss_mib_median_official": 311.291015625,
+  "rss_mib_median_v4": 244.47265625,
+  "native_sha256": "504f943c6933cf6e66082b7ca58c482f3f5d7ead353a47776e8c434e7b9f8444",
+  "plan_sha256": "2d66f911c77f98a8b831597685992473af4c20679a3e065323a4c426ccc005ee",
+  "dependency_pin_count": 13,
+  "verified_input_files": 155,
+  "no_network": true,
+  "signed_correlation_equal": true
+}

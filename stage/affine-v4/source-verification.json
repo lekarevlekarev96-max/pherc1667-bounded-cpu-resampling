@@ -1,0 +1,37 @@
+[
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/deformable.py",
+    "sha256": "3c6360bd97f85e4ccf3504fc0880ceee9613056a32b4469ed85b880a4bc87b4b",
+    "bytes": 33012
+  },
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/transform_fit.py",
+    "sha256": "f6f386e2e73187c9d54d6630966ebe808bf6fb4108e334bee3053722435cae57",
+    "bytes": 20735
+  },
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/point_fits.py",
+    "sha256": "533be7832f1c9c1fafca10816ce2ca96f7c0c1bfc8a5e97c0c9ca1c90aeb95a0",
+    "bytes": 4387
+  },
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/dense_correlation.py",
+    "sha256": "bc63c1dff0b9120521397755fa17ba119d7a7cd4383f79207e7144dae0e1c8c4",
+    "bytes": 47988
+  },
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/transform_io.py",
+    "sha256": "d72304ec53a3ad8d3a189463510208bcf7b878bc6dffcd6cd8c31a4da7a573c7",
+    "bytes": 4343
+  },
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/transform_schema.json",
+    "sha256": "2594e0735615a1915fe949666e7b4f7838979fc15d97015548679788e99f9f49",
+    "bytes": 11243
+  },
+  {
+    "factory_source": "https://raw.githubusercontent.com/ScrollPrize/villa/728f25be9a086c530cfaed82836b3da0036dc1db/foundation/volume-registration/pipeline/volreg/cores/volumes.py",
+    "sha256": "d3c83000db1977370cc06eb32daeca80d5b82b0fb0609ec19794ef58bd34fb06",
+    "bytes": 6956
+  }
+]

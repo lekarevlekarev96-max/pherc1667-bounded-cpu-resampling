@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "arrays_reopened": 4,
+  "exact_float32_values": 4194304,
+  "output_digests": {
+    "primary": "55f68e83d5813732b677043f9107625bb0376005ab91734024be9df93301cc2b",
+    "holdout": "58fb94e3ec3611dbfe8ca1c0f2201249da935f0b0111acf6fbab89d0702b1ed0"
+  },
+  "native_sha256": "504f943c6933cf6e66082b7ca58c482f3f5d7ead353a47776e8c434e7b9f8444",
+  "scope": "one reproduction pair; not a new speed benchmark"
+}

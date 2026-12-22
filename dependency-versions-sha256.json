@@ -1,0 +1,93 @@
+[
+  {
+    "name": "vc-delta3d",
+    "version": "0.3.2",
+    "archive_hashes": {
+      "sha256": "17ade9af78ea4e3410fc3d28ac64fb401c38ea8aa5c15dc2ce4bf72e48bccdb6"
+    }
+  },
+  {
+    "name": "zarr",
+    "version": "2.18.7",
+    "archive_hashes": {
+      "sha256": "ac3dc4033e9ae4e9d7b5e27c97ea3eaf1003cc0a07f010bd83d5134bf8c4b223"
+    }
+  },
+  {
+    "name": "numcodecs",
+    "version": "0.15.1",
+    "archive_hashes": {
+      "sha256": "c3a09e22140f2c691f7df26303ff8fa2dadcf26d7d0828398c0bc09b69e5efa3"
+    }
+  },
+  {
+    "name": "scikit-image",
+    "version": "0.26.0",
+    "archive_hashes": {
+      "sha256": "7df650e79031634ac90b11e64a9eedaf5a5e06fcd09bcd03a34be01745744466"
+    }
+  },
+  {
+    "name": "fsspec",
+    "version": "2026.9.0",
+    "archive_hashes": {
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+    }
+  },
+  {
+    "name": "ImageIO",
+    "version": "2.38.2",
+    "archive_hashes": {
+      "sha256": "d71174e7af8369a4f73525c5b1c0d2621eb2827ed3cfd7327560be02ac1b4084"
+    }
+  },
+  {
+    "name": "lazy-loader",
+    "version": "0.6",
+    "archive_hashes": {
+      "sha256": "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056"
+    }
+  },
+  {
+    "name": "networkx",
+    "version": "3.7",
+    "archive_hashes": {
+      "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0"
+    }
+  },
+  {
+    "name": "tifffile",
+    "version": "2026.12.12",
+    "archive_hashes": {
+      "sha256": "3330e1fcafb4ac7f00f0519195fde10943bd2f35615b6ef3985a79e6ddbb5fb2"
+    }
+  },
+  {
+    "name": "asciitree",
+    "version": "1.0.0",
+    "archive_hashes": {
+      "sha256": "4ec3e9dbf093e4b52577325071c11c669ad6fb180a78f168962d35b535d3f430"
+    }
+  },
+  {
+    "name": "Deprecated",
+    "version": "3.0.1",
+    "archive_hashes": {
+      "sha256": "eda314c115e8bc0fe52b90a6869e19240ac3cedb7449adfdba5981cf9ef693e1"
+    }
+  },
+  {
+    "name": "wrapt",
+    "version": "2.5.2",
+    "archive_hashes": {
+      "sha256": "092472b7b1494deef40dac5e9f6295013a9d51b112b5fbc4350f64dc2574e46a"
+    }
+  },
+  {
+    "name": "fasteners",
+    "version": "0.20",
+    "archive_hashes": {
+      "sha256": "9422c40d1e350e4259f509fb2e608d6bc43c0136f79a00db1b49046029d0b3b7"
+    }
+  }
+]
